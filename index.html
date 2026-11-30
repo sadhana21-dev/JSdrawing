@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>JS Drawing Application</h1>
+
+        <div class="toolbar">
+            <label for="shape">Select Shape:</label>
+
+            <select id="shape">
+                <option value="line">Line</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="circle">Circle</option>
+            </select>
+
+            <button id="clear">Clear Canvas</button>
+        </div>
+
+        <canvas id="drawingCanvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
